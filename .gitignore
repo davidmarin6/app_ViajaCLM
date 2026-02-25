@@ -1,0 +1,8 @@
+node_modules
+dist
+dist_electron
+.env
+*.log
+tsc_error.log
+build_error.log
+viajaclm-explorer
